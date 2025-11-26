@@ -1,0 +1,5 @@
+{
+  "name": "Consistent AI Story Creator",
+  "description": "Generate consistent character storyboards using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
